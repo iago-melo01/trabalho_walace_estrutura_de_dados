@@ -1,11 +1,8 @@
 public class Aluno {
 
     private int RGM;
-    ListaDisciplina listaDisciplinaEncadeada;
+    private ListaDisciplina listaDisciplinaEncadeada;
 
-    public Aluno() {
-
-    }
     public int getRGM() {
         return RGM;
     }
@@ -14,6 +11,13 @@ public class Aluno {
     }
     public Aluno(int rGM) {
         RGM = rGM;
+        this.listaDisciplinaEncadeada = new ListaDisciplina();
+    }
+    public ListaDisciplina getListaDisciplinaEncadeada() {
+        return listaDisciplinaEncadeada;
+    }
+    public void setListaDisciplinaEncadeada(ListaDisciplina listaDisciplinaEncadeada) {
+        this.listaDisciplinaEncadeada = listaDisciplinaEncadeada;
     }
     
 }
