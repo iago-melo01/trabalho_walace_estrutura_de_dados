@@ -13,11 +13,13 @@ public class Aluno {
         RGM = rGM;
         this.listaDisciplinaEncadeada = new ListaDisciplina();
     }
+    
+    public void inserirNaListaDisciplina(Disciplina disciplina){
+        this.listaDisciplinaEncadeada.inserirNaLista(disciplina);
+    }
+
     public ListaDisciplina getListaDisciplinaEncadeada() {
         return listaDisciplinaEncadeada;
-    }
-    public void setListaDisciplinaEncadeada(ListaDisciplina listaDisciplinaEncadeada) {
-        this.listaDisciplinaEncadeada = listaDisciplinaEncadeada;
     }
     
 }
